@@ -1,6 +1,6 @@
 # 交换 SFTP 两侧面板
 
-[English](README.md) | 中文
+[English](README.md) | 中文 · [Electerm 文档](https://docs.electerm.org)
 
 把 sftp 面板的远程文件放到左边、本地文件放到右边。
 
