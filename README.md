@@ -1,6 +1,6 @@
 # Swap SFTP Panes
 
-English | [中文](README_CN.md) · [Electerm documentation](https://docs.electerm.org)
+English | [中文](README_CN.md)
 
 Put the remote files on the left and the local files on the right in the SFTP panel.
 
